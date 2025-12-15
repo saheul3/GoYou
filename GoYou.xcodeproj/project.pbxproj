@@ -1,0 +1,608 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5BDE2DEF2EF01B13009ED15E /* GoYouApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BDE2DEE2EF01B13009ED15E /* GoYouApp.swift */; };
+		5BDE2DF12EF01B13009ED15E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BDE2DF02EF01B13009ED15E /* ContentView.swift */; };
+		5BDE2DF32EF01B19009ED15E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5BDE2DF22EF01B19009ED15E /* Assets.xcassets */; };
+		5BDE2DF62EF01B19009ED15E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5BDE2DF52EF01B19009ED15E /* Preview Assets.xcassets */; };
+		5BDE2DF82EF01B19009ED15E /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BDE2DF72EF01B19009ED15E /* Persistence.swift */; };
+		5BDE2DFB2EF01B19009ED15E /* GoYou.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 5BDE2DF92EF01B19009ED15E /* GoYou.xcdatamodeld */; };
+		5BDE2E052EF01B1A009ED15E /* GoYouTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BDE2E042EF01B1A009ED15E /* GoYouTests.swift */; };
+		5BDE2E0F2EF01B1A009ED15E /* GoYouUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BDE2E0E2EF01B1A009ED15E /* GoYouUITests.swift */; };
+		5BDE2E112EF01B1A009ED15E /* GoYouUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BDE2E102EF01B1A009ED15E /* GoYouUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5BDE2E012EF01B1A009ED15E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5BDE2DE32EF01B13009ED15E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5BDE2DEA2EF01B13009ED15E;
+			remoteInfo = GoYou;
+		};
+		5BDE2E0B2EF01B1A009ED15E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5BDE2DE32EF01B13009ED15E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5BDE2DEA2EF01B13009ED15E;
+			remoteInfo = GoYou;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		5BDE2DEB2EF01B13009ED15E /* GoYou.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GoYou.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5BDE2DEE2EF01B13009ED15E /* GoYouApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoYouApp.swift; sourceTree = "<group>"; };
+		5BDE2DF02EF01B13009ED15E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5BDE2DF22EF01B19009ED15E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5BDE2DF52EF01B19009ED15E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		5BDE2DF72EF01B19009ED15E /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		5BDE2DFA2EF01B19009ED15E /* GoYou.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = GoYou.xcdatamodel; sourceTree = "<group>"; };
+		5BDE2E002EF01B1A009ED15E /* GoYouTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoYouTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5BDE2E042EF01B1A009ED15E /* GoYouTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoYouTests.swift; sourceTree = "<group>"; };
+		5BDE2E0A2EF01B1A009ED15E /* GoYouUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoYouUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5BDE2E0E2EF01B1A009ED15E /* GoYouUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoYouUITests.swift; sourceTree = "<group>"; };
+		5BDE2E102EF01B1A009ED15E /* GoYouUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoYouUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5BDE2DE82EF01B13009ED15E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BDE2DFD2EF01B1A009ED15E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BDE2E072EF01B1A009ED15E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5BDE2DE22EF01B13009ED15E = {
+			isa = PBXGroup;
+			children = (
+				5BDE2DED2EF01B13009ED15E /* GoYou */,
+				5BDE2E032EF01B1A009ED15E /* GoYouTests */,
+				5BDE2E0D2EF01B1A009ED15E /* GoYouUITests */,
+				5BDE2DEC2EF01B13009ED15E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5BDE2DEC2EF01B13009ED15E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5BDE2DEB2EF01B13009ED15E /* GoYou.app */,
+				5BDE2E002EF01B1A009ED15E /* GoYouTests.xctest */,
+				5BDE2E0A2EF01B1A009ED15E /* GoYouUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5BDE2DED2EF01B13009ED15E /* GoYou */ = {
+			isa = PBXGroup;
+			children = (
+				5BDE2DEE2EF01B13009ED15E /* GoYouApp.swift */,
+				5BDE2DF02EF01B13009ED15E /* ContentView.swift */,
+				5BDE2DF22EF01B19009ED15E /* Assets.xcassets */,
+				5BDE2DF72EF01B19009ED15E /* Persistence.swift */,
+				5BDE2DF92EF01B19009ED15E /* GoYou.xcdatamodeld */,
+				5BDE2DF42EF01B19009ED15E /* Preview Content */,
+			);
+			path = GoYou;
+			sourceTree = "<group>";
+		};
+		5BDE2DF42EF01B19009ED15E /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				5BDE2DF52EF01B19009ED15E /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		5BDE2E032EF01B1A009ED15E /* GoYouTests */ = {
+			isa = PBXGroup;
+			children = (
+				5BDE2E042EF01B1A009ED15E /* GoYouTests.swift */,
+			);
+			path = GoYouTests;
+			sourceTree = "<group>";
+		};
+		5BDE2E0D2EF01B1A009ED15E /* GoYouUITests */ = {
+			isa = PBXGroup;
+			children = (
+				5BDE2E0E2EF01B1A009ED15E /* GoYouUITests.swift */,
+				5BDE2E102EF01B1A009ED15E /* GoYouUITestsLaunchTests.swift */,
+			);
+			path = GoYouUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5BDE2DEA2EF01B13009ED15E /* GoYou */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5BDE2E142EF01B1A009ED15E /* Build configuration list for PBXNativeTarget "GoYou" */;
+			buildPhases = (
+				5BDE2DE72EF01B13009ED15E /* Sources */,
+				5BDE2DE82EF01B13009ED15E /* Frameworks */,
+				5BDE2DE92EF01B13009ED15E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GoYou;
+			productName = GoYou;
+			productReference = 5BDE2DEB2EF01B13009ED15E /* GoYou.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5BDE2DFF2EF01B1A009ED15E /* GoYouTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5BDE2E172EF01B1A009ED15E /* Build configuration list for PBXNativeTarget "GoYouTests" */;
+			buildPhases = (
+				5BDE2DFC2EF01B1A009ED15E /* Sources */,
+				5BDE2DFD2EF01B1A009ED15E /* Frameworks */,
+				5BDE2DFE2EF01B1A009ED15E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5BDE2E022EF01B1A009ED15E /* PBXTargetDependency */,
+			);
+			name = GoYouTests;
+			productName = GoYouTests;
+			productReference = 5BDE2E002EF01B1A009ED15E /* GoYouTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		5BDE2E092EF01B1A009ED15E /* GoYouUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5BDE2E1A2EF01B1A009ED15E /* Build configuration list for PBXNativeTarget "GoYouUITests" */;
+			buildPhases = (
+				5BDE2E062EF01B1A009ED15E /* Sources */,
+				5BDE2E072EF01B1A009ED15E /* Frameworks */,
+				5BDE2E082EF01B1A009ED15E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5BDE2E0C2EF01B1A009ED15E /* PBXTargetDependency */,
+			);
+			name = GoYouUITests;
+			productName = GoYouUITests;
+			productReference = 5BDE2E0A2EF01B1A009ED15E /* GoYouUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5BDE2DE32EF01B13009ED15E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					5BDE2DEA2EF01B13009ED15E = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					5BDE2DFF2EF01B1A009ED15E = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 5BDE2DEA2EF01B13009ED15E;
+					};
+					5BDE2E092EF01B1A009ED15E = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 5BDE2DEA2EF01B13009ED15E;
+					};
+				};
+			};
+			buildConfigurationList = 5BDE2DE62EF01B13009ED15E /* Build configuration list for PBXProject "GoYou" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5BDE2DE22EF01B13009ED15E;
+			productRefGroup = 5BDE2DEC2EF01B13009ED15E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5BDE2DEA2EF01B13009ED15E /* GoYou */,
+				5BDE2DFF2EF01B1A009ED15E /* GoYouTests */,
+				5BDE2E092EF01B1A009ED15E /* GoYouUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5BDE2DE92EF01B13009ED15E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BDE2DF62EF01B19009ED15E /* Preview Assets.xcassets in Resources */,
+				5BDE2DF32EF01B19009ED15E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BDE2DFE2EF01B1A009ED15E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BDE2E082EF01B1A009ED15E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5BDE2DE72EF01B13009ED15E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BDE2DF82EF01B19009ED15E /* Persistence.swift in Sources */,
+				5BDE2DFB2EF01B19009ED15E /* GoYou.xcdatamodeld in Sources */,
+				5BDE2DF12EF01B13009ED15E /* ContentView.swift in Sources */,
+				5BDE2DEF2EF01B13009ED15E /* GoYouApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BDE2DFC2EF01B1A009ED15E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BDE2E052EF01B1A009ED15E /* GoYouTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BDE2E062EF01B1A009ED15E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BDE2E112EF01B1A009ED15E /* GoYouUITestsLaunchTests.swift in Sources */,
+				5BDE2E0F2EF01B1A009ED15E /* GoYouUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5BDE2E022EF01B1A009ED15E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5BDE2DEA2EF01B13009ED15E /* GoYou */;
+			targetProxy = 5BDE2E012EF01B1A009ED15E /* PBXContainerItemProxy */;
+		};
+		5BDE2E0C2EF01B1A009ED15E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5BDE2DEA2EF01B13009ED15E /* GoYou */;
+			targetProxy = 5BDE2E0B2EF01B1A009ED15E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5BDE2E122EF01B1A009ED15E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5BDE2E132EF01B1A009ED15E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5BDE2E152EF01B1A009ED15E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"GoYou/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = saheul.GoYou;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5BDE2E162EF01B1A009ED15E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"GoYou/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = saheul.GoYou;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5BDE2E182EF01B1A009ED15E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = saheul.GoYouTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GoYou.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GoYou";
+			};
+			name = Debug;
+		};
+		5BDE2E192EF01B1A009ED15E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = saheul.GoYouTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GoYou.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GoYou";
+			};
+			name = Release;
+		};
+		5BDE2E1B2EF01B1A009ED15E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = saheul.GoYouUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GoYou;
+			};
+			name = Debug;
+		};
+		5BDE2E1C2EF01B1A009ED15E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = saheul.GoYouUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GoYou;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5BDE2DE62EF01B13009ED15E /* Build configuration list for PBXProject "GoYou" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BDE2E122EF01B1A009ED15E /* Debug */,
+				5BDE2E132EF01B1A009ED15E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5BDE2E142EF01B1A009ED15E /* Build configuration list for PBXNativeTarget "GoYou" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BDE2E152EF01B1A009ED15E /* Debug */,
+				5BDE2E162EF01B1A009ED15E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5BDE2E172EF01B1A009ED15E /* Build configuration list for PBXNativeTarget "GoYouTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BDE2E182EF01B1A009ED15E /* Debug */,
+				5BDE2E192EF01B1A009ED15E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5BDE2E1A2EF01B1A009ED15E /* Build configuration list for PBXNativeTarget "GoYouUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BDE2E1B2EF01B1A009ED15E /* Debug */,
+				5BDE2E1C2EF01B1A009ED15E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		5BDE2DF92EF01B19009ED15E /* GoYou.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				5BDE2DFA2EF01B19009ED15E /* GoYou.xcdatamodel */,
+			);
+			currentVersion = 5BDE2DFA2EF01B19009ED15E /* GoYou.xcdatamodel */;
+			path = GoYou.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 5BDE2DE32EF01B13009ED15E /* Project object */;
+}
